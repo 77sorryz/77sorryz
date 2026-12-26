@@ -15,11 +15,6 @@ const saida = path.resolve("assets");
 const { chromium } = createRequire(path.resolve(process.env.PLAYWRIGHT_EM ?? ".", "package.json"))("playwright");
 const site = fs.readFileSync(path.join(portfolio, "site/index.html"), "utf8");
 const P = Function(`return ${site.match(/const P=(\[[\s\S]*?\n\]);/)[1]}`)();
-// frases que no perfil são diferentes das do portfólio
-const FRASES = {
-  smart7: { linhas: ["sua loja", "inteira", "cabe aqui."], linhasC: ["sua loja inteira", "cabe aqui."] },
-};
-for (const p of P) Object.assign(p, FRASES[p.id]);
 const foto = (n) => pathToFileURL(path.join(portfolio, "site/fotos", `${n}.webp`)).href;
 const tmp = fs.mkdtempSync(path.join(os.tmpdir(), "perfil-"));
 const FONTE = "https://fonts.googleapis.com/css2?family=Anybody:wdth,wght@50..150,400..900&display=block";
