@@ -1,120 +1,109 @@
-<!-- Perfil de 77sorryz. Imagens vivas (status e cobra) são geradas pela Action em .github/workflows/perfil.yml -->
+<!-- As imagens de assets/ saem de scripts/imagens.mjs, que lê a pasta do portfólio. -->
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="assets/banner-light.svg">
-  <img alt="sorry. — Keven · código, design e movimento" src="assets/banner-dark.svg" width="100%">
-</picture>
-
-<p align="center">
-  <img alt="" src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=17&duration=3200&pause=1000&color=3D7BFF&center=true&vCenter=true&width=720&height=36&lines=Sistemas+que+rodam+neg%C3%B3cio+de+verdade;Ferramentas+com+IA+para+o+dia+a+dia;Apps+desktop+que+fazem+cada+tecla+soar;Interfaces+com+hierarquia+e+movimento;Valorant+%C2%B7+Nolan+%C2%B7+fic%C3%A7%C3%A3o+cient%C3%ADfica">
-</p>
-
-<p align="center">
-  <a href="https://www.tiktok.com/@keven.yz"><img alt="TikTok" src="https://img.shields.io/badge/TikTok-@keven.yz-07080B?style=for-the-badge&logo=tiktok&logoColor=white&labelColor=0E1015"></a>
-  <a href="https://discord.com/users/810005107801718804"><img alt="Discord" src="https://img.shields.io/badge/Discord-@xsxry-3D7BFF?style=for-the-badge&logo=discord&logoColor=white&labelColor=0E1015"></a>
-</p>
-
-<br>
-
-**Keven, o sorry**, constrói sistemas, interfaces e ferramentas com IA que encurtam o dia a dia.
-Do banco de dados ao app instalável, com o mesmo cuidado no código e no que aparece na tela.
-
-<br>
-
-### `01` · Agora
-
-<a href="https://discord.com/users/810005107801718804">
+<p><a href="https://lowrender.xyz/sorry/">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/77sorryz/77sorryz/output/status-dark.svg">
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/77sorryz/77sorryz/output/status-light.svg">
-    <img alt="O que está tocando no Spotify ou o jogo aberto agora" src="https://raw.githubusercontent.com/77sorryz/77sorryz/output/status-dark.svg" width="640">
+    <source media="(max-width: 600px)" srcset="assets/banner-celular.svg">
+    <img alt="sorry. Sistemas e apps feitos do zero, do desenho ao código." src="assets/banner.svg" width="100%">
   </picture>
-</a>
+</a></p>
 
-<sub>Lido do Discord a cada 10 minutos por uma GitHub Action deste repositório.</sub>
-
-<br><br>
-
-### `02` · Projetos
-
-<table>
-  <tr>
-    <td width="44%" valign="top">
-      <h3>Smart<span>7</span></h3>
-      <p>ERP multiloja para varejo: frente de caixa, nota fiscal, estoque, financeiro e relatórios, com os dados de cada loja isolados.</p>
-      <p>
-        ▸ PDV com leitor de código de barras e impressão térmica<br>
-        ▸ NF-e e NFC-e com contingência quando a SEFAZ cai<br>
-        ▸ Estoque transacional, tudo ou nada<br>
-        ▸ 82 permissões e 5 perfis por loja<br>
-        ▸ 30 relatórios, com envio agendado por e-mail
-      </p>
-      <p><img alt="TypeScript, React, Node.js, Express, PostgreSQL, Tailwind, Vite" src="https://skillicons.dev/icons?i=ts,react,nodejs,express,postgres,tailwind,vite&perline=7" height="34"></p>
-      <sub>Código privado · telas reais com dados de demonstração</sub>
-    </td>
-    <td width="56%">
-      <picture>
-        <source media="(prefers-color-scheme: dark)" srcset="assets/smart7-dark.jpg">
-        <source media="(prefers-color-scheme: light)" srcset="assets/smart7-light.jpg">
-        <img alt="Visão geral do Smart7" src="assets/smart7-dark.jpg" width="100%">
-      </picture>
-    </td>
-  </tr>
-  <tr>
-    <td width="56%">
-      <picture>
-        <source media="(prefers-color-scheme: dark)" srcset="assets/sorryhub-dark.jpg">
-        <source media="(prefers-color-scheme: light)" srcset="assets/sorryhub-light.jpg">
-        <img alt="Início do sorry hub: WPM ao vivo, sinal, mapa de calor, Discord e ideias" src="assets/sorryhub-dark.jpg" width="100%">
-      </picture>
-    </td>
-    <td width="44%" valign="top">
-      <h3>sorry<span>.</span> hub</h3>
-      <p>App desktop para Windows: cada tecla vira o som de um teclado mecânico e, em volta disso, um hub do dia a dia.</p>
-      <p>
-        ▸ 54 pacotes de som de teclados reais<br>
-        ▸ WPM ao vivo, sinal e mapa de calor das teclas<br>
-        ▸ App em foco, tempo jogado e perfis automáticos<br>
-        ▸ Histórico local: só contagens, nunca texto<br>
-        ▸ Overlay no jogo, Rich Presence e atualização sozinha
-      </p>
-      <p><img alt="Electron, React, TypeScript, Tailwind, Vite" src="https://skillicons.dev/icons?i=electron,react,ts,tailwind,vite&perline=5" height="34"></p>
-      <sub>Código privado · telas reais com dados de demonstração</sub>
-    </td>
-  </tr>
-</table>
+**[Ver o portfólio](https://lowrender.xyz/sorry/)** · [English](https://lowrender.xyz/sorry/en/) · [Discord](https://discord.com/users/810005107801718804) · [X](https://x.com/Sorry2I) · [TikTok](https://www.tiktok.com/@keven.yz) · [Pinterest](https://www.pinterest.com/sorrytdz/)
 
 <br>
 
-### `03` · Ferramentas
+## Uns são pra vender
 
-<img alt="TypeScript, React, Node.js, Express, PostgreSQL, Python, Electron, Tailwind, Vite, VS Code, Photoshop, Git, GitHub" src="https://skillicons.dev/icons?i=ts,react,nodejs,express,postgres,python,electron,tailwind,vite,vscode,ps,git,github&perline=13">
+<p><a href="https://lowrender.xyz/sorry/#smart7">
+  <picture>
+    <source media="(max-width: 600px)" srcset="assets/smart7-celular.webp">
+    <img alt="sorry, sua loja inteira cabe aqui. Frente de caixa do Smart7" src="assets/smart7.webp" width="100%">
+  </picture>
+</a></p>
 
-Com **Claude** como parceiro de código, do plano ao teste.
+**Smart7** é o sistema inteiro de uma loja de celular: caixa, estoque por IMEI, ordem de serviço, nota fiscal, financeiro e RH no mesmo lugar. Mais de 15 lojas já usam.
 
-<br>
-
-### `04` · Fora do editor
-
-| Em rotação | Na tela | No fone |
-|:--|:--|:--|
-| Valorant | Christopher Nolan, todos | Yunkvino |
-| Minecraft | Marvel e DC, todos | Veigh |
-| FiveM | Jumper | Niink |
-| Forza Horizon 4 · 5 · 6 | Suits | G.A |
-| Elden Ring | MobLand | LH Chucro |
-| Cyberpunk 2077 | As séries novas da HBO | AK Lipe |
-| Aion 2 · New World | Ficção científica e viagens espaciais | Ghard |
+<sub>React, TypeScript, Express e PostgreSQL · <a href="https://lowrender.xyz/sorry/smart7/">Ver o site</a></sub>
 
 <br>
 
-### `05` · Contribuições
+<p><a href="https://lowrender.xyz/sorry/#kaze">
+  <picture>
+    <source media="(max-width: 600px)" srcset="assets/kaze-celular.webp">
+    <img alt="sorry, agora eu só dou a direção. Conversa do Kaze com vários agentes" src="assets/kaze.webp" width="100%">
+  </picture>
+</a></p>
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/77sorryz/77sorryz/output/snake-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/77sorryz/77sorryz/output/snake.svg">
-  <img alt="Cobra comendo o gráfico de contribuições" src="https://raw.githubusercontent.com/77sorryz/77sorryz/output/snake-dark.svg" width="100%">
-</picture>
+**Kaze** facilita programar com IA no Mac. Vários agentes trabalham ao mesmo tempo numa conversa só, cada um na sua cópia do projeto, e o app junta o que ficou pronto. O nome é vento em japonês.
 
-<p align="right"><sub>sorry<b>.</b> · feito em código, quadro a quadro</sub></p>
+<sub>Swift, AppKit e Metal</sub>
+
+<br>
+
+<p><a href="https://lowrender.xyz/sorry/#ensaio">
+  <picture>
+    <source media="(max-width: 600px)" srcset="assets/ensaio-celular.webp">
+    <img alt="sorry, parei de programar sozinho. Maestro do Ensaio com a linha do tempo de cada agente" src="assets/ensaio.webp" width="100%">
+  </picture>
+</a></p>
+
+**Ensaio** orquestra as IAs que programam: um maestro planeja, divide e delega. Cada turno vira um ponto de volta, e dá pra acompanhar pelo celular. Beta aberto, pra Mac e Windows.
+
+<sub>Swift no Mac, Electron no Windows · <a href="https://ensaio.site">ensaio.site</a></sub>
+
+<br>
+
+## Outros são só meus
+
+<p><a href="https://lowrender.xyz/sorry/#margem">
+  <picture>
+    <source media="(max-width: 600px)" srcset="assets/margem-celular.webp">
+    <img alt="sorry, planilha. Visão geral do Margem com o gasto do mês" src="assets/margem.webp" width="100%">
+  </picture>
+</a></p>
+
+**Margem** é um controle financeiro que lê os bancos sozinho, pelo Open Finance, e já mostra como o mês deve terminar.
+
+<sub>Next.js e Postgres · <a href="https://margem-rosy.vercel.app/sobre">Ver o site</a></sub>
+
+<br>
+
+<p><a href="https://lowrender.xyz/sorry/#orla">
+  <picture>
+    <source media="(max-width: 600px)" srcset="assets/orla-celular.webp">
+    <img alt="sorry, fiz um navegador. Orla com a tela dividida entre dois sites" src="assets/orla.webp" width="100%">
+  </picture>
+</a></p>
+
+**Orla** é um navegador pra Mac e iPhone, em uso todo dia. Tem espaços pra separar os assuntos, tela dividida e uma paleta no ⌘K.
+
+<sub>Swift, SwiftUI e WebKit</sub>
+
+<br>
+
+<p><a href="https://lowrender.xyz/sorry/#hub">
+  <picture>
+    <source media="(max-width: 600px)" srcset="assets/hub-celular.webp">
+    <img alt="sorry, era pra ser só um barulhinho. Biblioteca de sons de teclado do sorry hub" src="assets/hub.webp" width="100%">
+  </picture>
+</a></p>
+
+**sorry hub** começou como som de teclado mecânico no Windows e juntou digitação, histórico e diário num app só. São 54 pacotes de som. Ele conta as teclas, mas nunca guarda o texto.
+
+<sub>Electron e React</sub>
+
+<br>
+
+<sub>Os projetos têm código privado. As telas são reais, com dados de exemplo.</sub>
+
+<br>
+
+## Feito com
+
+- **Mac e iPhone:** Swift, SwiftUI, AppKit, Metal, WebKit
+- **Web:** TypeScript, React, Next.js, Node.js, Express, PostgreSQL
+- **Windows:** Electron, React
+- **No dia a dia:** Claude, Python, Photoshop
+
+<br>
+
+Agora sim, sem desculpa: [me chama no Discord](https://discord.com/users/810005107801718804), é **@xsxry**.
